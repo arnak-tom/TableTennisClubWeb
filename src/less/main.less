@@ -1,0 +1,51 @@
+@import "variables.less";
+@import "base.less";
+@import "layout.less";
+
+@import "components/hero.less";
+@import "components/news.less";
+@import "components/header.less";
+@import "components/cards.less";
+@import "components/contact.less";
+@import "components/navbar.less";
+
+// 🍔 menu button
+// .menu-toggle {
+//     display: none;
+//     font-size: 24px;
+//     background: none;
+//     border: none;
+//     cursor: pointer;
+// }
+
+// 🔻 Footer
+.footer {
+    text-align: center;
+    padding: 30px;
+    color: #777;
+}
+
+// 📱 Responsive
+@media (max-width: 768px) {
+
+    // .nav {
+    //     display: none;
+    //     flex-direction: column;
+    //     background: white;
+    //     position: absolute;
+    //     top: 60px;
+    //     right: 20px;
+    //     border-radius: 10px;
+    //     box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    //     padding: 10px;
+    // }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+}
+

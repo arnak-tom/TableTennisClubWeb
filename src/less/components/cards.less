@@ -1,0 +1,40 @@
+.cards {
+    display: flex;
+    gap: @space-lg;
+    margin-top: @space-lg;
+    align-items: stretch;
+}
+
+.card {
+    background: @card-bg;
+    padding: @space-lg;
+    border-radius: @radius;
+    flex: 1;
+
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    transition: all 0.25s ease;
+
+    display: flex;
+    flex-direction: column;
+
+    &:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+    }
+
+    h3 {
+        margin-top: 0;
+        margin-bottom: @space-sm;
+    }
+
+    p {
+        margin: 0;
+        opacity: 0.85;
+    }
+}
+
+@media (max-width: 768px) {
+    .cards {
+        flex-direction: column;
+    }
+}

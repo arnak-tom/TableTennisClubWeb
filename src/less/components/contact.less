@@ -1,0 +1,34 @@
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: @space-md;
+}
+
+.contact-item {
+    background: white;
+    padding: @space-lg;
+    border-radius: @radius;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    transition: all 0.25s ease;
+
+    &:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+    }
+
+    .name {
+        font-weight: 600;
+        font-size: 18px;
+    }
+
+    .role {
+        font-size: 14px;
+        color: #777;
+        margin-bottom: @space-sm;
+    }
+
+    .info {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+}

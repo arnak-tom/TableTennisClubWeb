@@ -1,0 +1,49 @@
+.header {
+    background: white;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.nav {
+    display: flex;
+
+    a {
+        margin-left: 20px;
+        text-decoration: none;
+        color: #333;
+        position: relative;
+
+        &:hover {
+            color: @primary;
+        }
+
+        // underline animace
+        &::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: @primary;
+            left: 0;
+            bottom: -4px;
+            transition: 0.3s;
+        }
+
+        &:hover::after {
+            width: 100%;
+        }
+    }
+}

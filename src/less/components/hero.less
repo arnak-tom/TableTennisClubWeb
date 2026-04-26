@@ -1,0 +1,89 @@
+.hero {
+    position: relative;
+    background: linear-gradient(135deg, @primary, @secondary);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    overflow: hidden;
+
+    // jemný „depth“ overlay
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.08);
+        pointer-events: none;
+    }
+
+    h1 {
+        font-size: 42px;
+        margin-bottom: @space-sm;
+        letter-spacing: -0.5px;
+        position: relative;
+    }
+
+    p {
+        font-size: 18px;
+        opacity: 0.9;
+        max-width: 600px;
+        margin: 0 auto;
+        position: relative;
+    }
+
+    button {
+        margin-top: @space-lg;
+        background: white;
+        color: @primary;
+        border: none;
+        padding: 14px 26px;
+        border-radius: 999px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.25s ease;
+        position: relative;
+
+        &:hover {
+            transform: translateY(-2px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+    }
+}
+
+/* ilustrace jako vrstva */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../src/assets/hero-pencil.png");
+    background-repeat: no-repeat;
+    background-position: 70% bottom;
+    background-size: 600px;
+    // opacity: 0.35;
+    pointer-events: none;
+}
+
+/* tmavý overlay kvůli čitelnosti */
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, transparent 40%, rgba(0,0,0,0.1) 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    margin: 0 auto;
+    transform: translateX(-40px);
+}
+
+@media (max-width: 768px) {
+    .hero::before {
+        background-size: 320px;
+        background-position: center bottom;
+        opacity: 0.25;
+    }
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="cs">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Stolní tenis mládež</title>
+
+        <link rel="stylesheet" href="../dist/styles.css">
+    </head>
+
+    <body>
+
+        <header class="navbar">
+            <div class="container nav-content">
+                
+                <div class="logo">🏓 Ping Pong Klub</div>
+
+                <nav class="nav-links" id="navLinks">
+                    <a href="#">Domů</a>
+                    <a href="#">Tréninky</a>
+                    <a href="#news">Novinky</a>
+                    <a href="#gallery">Galerie</a>
+                    <a href="#contact">Kontakt</a>
+                </nav>
+
+                <button class="menu-toggle" id="menuToggle">☰</button>
+
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Stolní tenis mládeže</h1>
+                <p>Trénujeme, soutěžíme a bavíme se sportem</p>
+                <button>Chci se přidat</button>
+            </div>
+        </section>
+
+        <section class="info">
+            <div class="container cards">
+                <div class="card">
+                    <h3>🕒 Tréninky</h3>
+                    <p>Po–Pá od 15:00</p>
+                </div>
+                <div class="card">
+                    <h3>📍 Kde nás najdeš</h3>
+                    <p>Městská sportovní hala</p>
+                </div>
+                <div class="card">
+                    <h3>👥 Pro koho</h3>
+                    <p>Děti od 6 let</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="news" class="news">
+            <div class="container">
+                <h2>📰 Novinky</h2>
+
+                <div id="newsList" class="news-list">
+                    <!-- dynamicky přes TS -->
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section-alt">
+            <div class="container">
+                <h2>📞 Kontakty</h2>
+
+                <div id="contactList" class="contact-list">
+                    <!-- generováno TS -->
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container">
+                <p>© 2026 Ping Pong Klub</p>
+            </div>
+        </footer>
+
+    </body>
+
+</html>
+
+<script src="../dist/bundle.js"></script>

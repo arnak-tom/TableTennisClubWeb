@@ -1,0 +1,23 @@
+{
+  "name": "tabletennisclubweb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "build:js": "esbuild src/ts/main.ts --bundle --outfile=dist/bundle.js",
+    "build:css": "lessc src/less/main.less dist/styles.css",
+    "build": "npm run build:js && npm run build:css",
+    "watch:js": "esbuild src/ts/main.ts --bundle --outfile=dist/bundle.js --watch",
+    "watch:css": "chokidar \"src/less/**/*.less\" -c \"npm run build:css\"",
+    "start": "npm run build && npm run watch:js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "chokidar-cli": "^3.0.0",
+    "esbuild": "^0.28.0",
+    "less": "^4.6.4",
+    "typescript": "^6.0.3"
+  }
+}
